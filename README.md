@@ -11,7 +11,7 @@ Thumbnails are cropped; select one to see the full photo.
 </tr>
 <tr>
 <td align="center" width="33%"><a href="Leaves.jpg"><img src="thumbnails/Leaves.webp" width="240" alt="Overlapping green leaves photographed from above"></a><br><b>Leaves</b><br><a href="Leaves.jpg?raw=true">Original</a> · 5504×4128 · 5.6 MB</td>
-<td align="center" width="33%"><a href="Setup.JPG"><img src="thumbnails/Setup.webp" width="240" alt="Headphones, a white keyboard, and a dark desk mat on a red desk"></a><br><b>Setup</b><br><a href="Setup.JPG?raw=true">Original</a> · 3480×6192 · 2.8 MB</td>
+<td align="center" width="33%"><a href="Setup.JPG"><img src="thumbnails/Setup.webp" width="240" alt="Headphones, a white keyboard, and a closed dark laptop on a red desk mat"></a><br><b>Setup</b><br><a href="Setup.JPG?raw=true">Original</a> · 3480×6192 · 2.8 MB</td>
 <td align="center" width="33%"><a href="Cloud.jpg"><img src="thumbnails/Cloud.webp" width="240" alt="A dark cloud with a warm sunlit edge beneath an overcast sky"></a><br><b>Cloud</b><br><a href="Cloud.jpg?raw=true">Original</a> · 5504×4128 · 4.4 MB</td>
 </tr>
 <tr>
@@ -32,5 +32,4 @@ Thumbnails are cropped; select one to see the full photo.
 
 ## Using these photos
 
-© Eshayat. You are welcome to view and download the photos for personal use. No
-reuse license has been chosen, so please ask before publishing, editing, or selling them.
+© Eshayat. No reuse license has been chosen, so please ask before reusing the photos.
